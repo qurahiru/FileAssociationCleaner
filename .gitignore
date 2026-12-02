@@ -1,0 +1,9 @@
+/dist/
+/backups/
+*.user
+*.suo
+*.pdb
+*.reg
+*.csv
+*.etl
+*.pml
